@@ -1,0 +1,6 @@
+{
+  "dependencies": {
+    "@supabase/supabase-js": "^2.99.0",
+    "pm2": "^6.0.14"
+  }
+}

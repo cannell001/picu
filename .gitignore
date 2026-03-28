@@ -1,0 +1,26 @@
+# Ignore trained model artifacts
+models_joblibs/
+models/
+*.joblib
+json_metrics/
+
+# Python cache and virtual environments
+__pycache__/
+*.pyc
+venv/
+
+# Local generated caches and temporary data
+.cache/
+temp_data/
+
+# Node dependencies/build outputs at repository root
+node_modules/
+
+# Local environment variables and local databases
+# (never commit secrets)
+.env
+frontend/.env
+frontend/.env.*
+!frontend/.env.example
+Gradio/.env.*
+*.db
